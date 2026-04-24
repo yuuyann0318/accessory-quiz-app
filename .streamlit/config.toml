@@ -1,0 +1,10 @@
+[theme]
+# UIの配色：無彩色 + ローズテラコッタ + セージグリーン
+primaryColor = "#B47661"
+backgroundColor = "#FAF8F5"
+secondaryBackgroundColor = "#F2EEE8"
+textColor = "#2A2622"
+font = "sans serif"
+
+[browser]
+gatherUsageStats = false
